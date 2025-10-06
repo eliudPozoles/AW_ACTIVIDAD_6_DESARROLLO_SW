@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    
+}
+
+
+
+
+body{
+    background-image: url("../image/cielo-rayos-sol_190474-566.webp");
+}
+
+
+main{padding: 20px;}
+         section,article,aside{
+                background-color: rgb(255, 255, 255);
+                padding: 15px;
+                margin-bottom: 15px;
+                border-radius: 5px;
+                box-shadow: 0 0 0px rgba(94, 0, 0, 0.767);}
+
+
+                img{
+                windth:100px;
+                height: 500px;
+                border-radius: 0%;
+                border: none;
+
+            }

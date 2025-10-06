@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: url("../image/cielo-rayos-sol_190474-566.webp");
+}
+
+
+
+html{
+    scroll-behavior: smooth;/*se resvala la pagina con el efecto smooth*/
+}
+
+
+
+.contenido{
+    height: 100vh;
+    background-size: 100% auto;
+    background-attachment: fixed;/* esto es para mantener la imagen de fondo fija*/
+    background-repeat: no-repeat;
+
+}
+
+#zona1{
+    background-image: url('../image/gringolandia.jpg');
+    background-position:cover;
+    align-items:center;
+
+}
+
+#zona2{
+    background-image: url('../image/francia.jpg');
+    background-position:cover;
+    align-items:center;
+
+}
+
+#zona3{
+    background-image: url('../image/alemania.jpg');
+    background-position:cover;
+    align-items:center;
+
+}
+
+
+.section{
+             color: rgb(51, 1, 1);
+                text-align: center;
+                color: aliceblue;
+                padding: 10px;
+        }
